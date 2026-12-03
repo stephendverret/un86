@@ -1,0 +1,22 @@
+[
+ {
+  "date": "2026-12-07", "slug": "one-head", "type": "reel",
+  "title": {"kicker": "86 stories", "headline": "Ordering lives in one person's head.", "sub": "And it takes the day off when they do."},
+  "segments": [
+   {"clip": "count", "kicker": "Anyone can count", "caption": "Count on your own phone."},
+   {"clip": "order", "kicker": "Below par", "caption": "Each rep's order, built from the count."},
+   {"clip": "ways", "kicker": "Their way", "caption": "Text, email, call or their website."}
+  ],
+  "end": {"kicker": "UN86", "headline": "Out of one head. Onto every phone.", "body": "Pars, vendors and order days in one place.", "button": "Free for 14 days", "foot": "Link in bio"}
+ },
+ {
+  "date": "2026-12-09", "slug": "snap-the-invoice", "type": "phone", "theme": "paper",
+  "kicker": "How it works", "headline": "Snap the invoice. Check it. Tap Save.",
+  "body": "Nothing changes until you do.", "screen": "scan.jpg"
+ },
+ {
+  "date": "2026-12-11", "slug": "free-foh-guide", "type": "list", "theme": "ink",
+  "kicker": "Free guide", "headline": "The front-of-house order guide. Free.",
+  "rows": [["129", "items the floor, bar and to-go counter run out of"], ["14", "sections, ready to print and tape up"], ["4", "columns: par, on hand, order, vendor"], ["Get it", "un86.app/foh-order-guide"]]
+ }
+]
