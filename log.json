@@ -54,5 +54,29 @@
   "headline": "Launch carousel: 86 means to run out; UN86 gets it back on the shelf; soft open special (posted by hand)",
   "file": "",
   "bufferPostId": ""
+ },
+ {
+  "date": "2026-12-07",
+  "pillar": "86 stories",
+  "type": "reel",
+  "headline": "Ordering lives in one person's head.",
+  "file": "posts/2026-12-07-one-head.mp4",
+  "bufferPostId": "6b11c0cf430632ecb811a88b"
+ },
+ {
+  "date": "2026-12-09",
+  "pillar": "How it works",
+  "type": "image",
+  "headline": "Snap the invoice. Check it. Tap Save.",
+  "file": "posts/2026-12-09-snap-the-invoice.jpg",
+  "bufferPostId": "6b11c0d0ebe07c47ff1725ea"
+ },
+ {
+  "date": "2026-12-11",
+  "pillar": "Free guide",
+  "type": "image",
+  "headline": "The front-of-house order guide. Free.",
+  "file": "posts/2026-12-11-free-foh-guide.jpg",
+  "bufferPostId": "6b11c0d1bc1152233c7624b7"
  }
 ]

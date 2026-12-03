@@ -139,7 +139,7 @@ def make_reel(pg, p, dest):
     run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(tmp / "list.txt"), "-c", "copy", "-movflags", "+faststart", str(dest) + ".part.mp4"])
     os.replace(str(dest) + ".part.mp4", dest)
     # cover frame for previews
-    run(["ffmpeg", "-v", "error", "-y", "-i", str(dest), "-frames:v", "1", "-q:v", "3", str(dest.with_suffix(".jpg"))])
+    run(["ffmpeg", "-v", "error", "-y", "-ss", "1", "-i", str(dest), "-frames:v", "1", "-q:v", "3", str(dest.with_suffix(".jpg"))])
 
 
 def main(spec):
