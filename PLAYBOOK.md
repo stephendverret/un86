@@ -13,6 +13,9 @@ and messages Stephen a preview. They post unless he says stop.
 
 ## Voice and rules
 - Plain, warm, restaurant-floor talk. Short sentences. Sentence case.
+- **Audience:** independent bars and restaurants lead. Wine and bottle shops use UN86 too: mention them alongside
+  ("bars, restaurants and bottle shops") where it fits, and about one post a month can speak to a shop directly
+  (counting by the bottle, ordering by the bottle or case, out-of-stock and allocated wines, don't order again).
 - **No French words, phrases, names or ideas, ever.** Avoid Cajun or French surnames in examples (use names like Jordan, Dana, Sam).
 - **No location line** (do not say Lafayette or Louisiana) and **no personal names** of the founder on public posts.
 - **Do not promise what the app does not do.** It counts, shows what is below par, builds each rep's order for text, email,
@@ -20,9 +23,10 @@ and messages Stephen a preview. They post unless he says stop.
   Never say "before anyone notices" or similar.
 - Facts to keep straight: 14-day free trial, no card. Plans: Meat & Potatoes, The Whole Enchilada, Family Style.
   Invoice scan is on The Whole Enchilada and Family Style. Soft open special: free setup and 50% off the first 3 months,
-  for any restaurant that signs up by January 1, 2027 (no limit on how many; never say "first 10") (un86.app/softopen). Demo: demo.un86.app (or "the demo at un86.app").
+  for any bar, restaurant or shop that signs up by January 1, 2027 (no limit on how many; never say "first 10") (un86.app/softopen). Demo: demo.un86.app (or "the demo at un86.app").
 - Captions: hook line, 2 to 4 short paragraphs, one call to action (demo, link in bio, or the guide), 3 to 5 hashtags from:
   #restaurantowner #restaurantlife #barmanager #foh #restaurantmanagement #foodcost #inventory #smallbusiness #bartender
+  (shop posts: #bottleshop #wineshop #liquorstore #smallbusiness #inventory)
 - Reels post without music. Captions on screen carry them.
 
 ## Using what's already planned
