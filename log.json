@@ -78,5 +78,29 @@
   "headline": "The front-of-house order guide. Free.",
   "file": "posts/2026-12-11-free-foh-guide-tm.jpg",
   "bufferPostId": "6b11c0d1bc1152233c7624b7"
+ },
+ {
+  "date": "2026-12-14",
+  "pillar": "How it works",
+  "type": "reel",
+  "headline": "Tap plus. Tap minus. That's the count.",
+  "file": "posts/2026-12-14-count-by-tapping.mp4",
+  "bufferPostId": "6b1afb544095f34b45920fd8"
+ },
+ {
+  "date": "2026-12-16",
+  "pillar": "Offer",
+  "type": "image",
+  "headline": "Setup's on us. Through January 1.",
+  "file": "posts/2026-12-16-setup-on-us.jpg",
+  "bufferPostId": "6b1afb53c1a40dbc1b02096f"
+ },
+ {
+  "date": "2026-12-18",
+  "pillar": "How it works",
+  "type": "image",
+  "headline": "Every rep gets the order their way.",
+  "file": "posts/2026-12-18-every-rep-their-way.jpg",
+  "bufferPostId": "6b1afb4c625585b8a1c82c2b"
  }
 ]
