@@ -1,22 +1,23 @@
 [
  {
-  "date": "2026-12-07", "slug": "one-head", "type": "reel",
-  "title": {"kicker": "86 stories", "headline": "Ordering lives in one person's head.", "sub": "And it takes the day off when they do."},
+  "date": "2026-12-14", "slug": "count-by-tapping", "type": "reel",
+  "title": {"kicker": "How it works", "headline": "Tap plus. Tap minus. That's the count.", "sub": "No clipboard. No retyping it later."},
   "segments": [
-   {"clip": "count", "kicker": "Anyone can count", "caption": "Count on your own phone."},
-   {"clip": "order", "kicker": "Below par", "caption": "Each rep's order, built from the count."},
-   {"clip": "ways", "kicker": "Their way", "caption": "Text, email, call or their website."}
+   {"clip": "count", "kicker": "Tap to count", "caption": "Anyone counts on their own phone.", "start": 0, "dur": 2.3},
+   {"clip": "count", "kicker": "As you go", "caption": "See what's below par right away.", "start": 2.3},
+   {"clip": "order", "kicker": "Ready to send", "caption": "The count becomes each rep's order."}
   ],
-  "end": {"kicker": "UN86", "headline": "Out of one head. Onto every phone.", "body": "Pars, vendors and order days in one place.", "button": "Free for 14 days", "foot": "Link in bio"}
+  "end": {"kicker": "UN86", "headline": "Count with the phone in your pocket.", "body": "For bars, restaurants and bottle shops.", "button": "Try the demo", "foot": "demo.un86.app"}
  },
  {
-  "date": "2026-12-09", "slug": "snap-the-invoice", "type": "phone", "theme": "paper",
-  "kicker": "How it works", "headline": "Snap the invoice. Check it. Tap Save.",
-  "body": "Nothing changes until you do.", "screen": "scan.jpg"
+  "date": "2026-12-16", "slug": "setup-on-us", "type": "offer", "theme": "ink",
+  "kicker": "Soft open special", "headline": "Setup's on us. Through January 1.",
+  "rows": [["Free", "setup: we load your items, vendors and pars"], ["50% off", "any plan for your first 3 months"], ["14 days", "free trial first, no card"]],
+  "button": "un86.app/softopen"
  },
  {
-  "date": "2026-12-11", "slug": "free-foh-guide", "type": "list", "theme": "ink",
-  "kicker": "Free guide", "headline": "The front-of-house order guide. Free.",
-  "rows": [["129", "items the floor, bar and to-go counter run out of"], ["14", "sections, ready to print and tape up"], ["4", "columns: par, on hand, order, vendor"], ["Get it", "un86.app/foh-order-guide"]]
+  "date": "2026-12-18", "slug": "every-rep-their-way", "type": "list", "theme": "paper",
+  "kicker": "How it works", "headline": "Every rep gets the order their way.",
+  "rows": [["Text", "for the liquor rep"], ["Email", "for the wine rep"], ["Call", "with the list in front of you"], ["Website", "for the reps who want it online"]]
  }
 ]
