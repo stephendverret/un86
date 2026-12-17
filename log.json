@@ -102,5 +102,29 @@
   "headline": "Every rep gets the order their way.",
   "file": "posts/2026-12-18-every-rep-their-way.jpg",
   "bufferPostId": "6b1afb4c625585b8a1c82c2b"
+ },
+ {
+  "date": "2026-12-21",
+  "pillar": "86 stories",
+  "type": "reel",
+  "headline": "Your reps take the holidays off. Your bar doesn't.",
+  "file": "posts/2026-12-21-holiday-short-week.mp4",
+  "bufferPostId": "6b2435f476f5ded18efe8b6d"
+ },
+ {
+  "date": "2026-12-23",
+  "pillar": "Behind the build",
+  "type": "image",
+  "headline": "Built behind a bar, not in an office.",
+  "file": "posts/2026-12-23-built-behind-a-bar.jpg",
+  "bufferPostId": "6b2435ea78fc2021b70e75fc"
+ },
+ {
+  "date": "2026-12-25",
+  "pillar": "How it works (bottle shops)",
+  "type": "image",
+  "headline": "Count the bubbles before New Year's Eve.",
+  "file": "posts/2026-12-25-count-the-bubbles.jpg",
+  "bufferPostId": "6b2435f5978e13739a4445a9"
  }
 ]
